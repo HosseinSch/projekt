@@ -1,0 +1,17 @@
+id;filename;conf;crop_path;annotated_path;status
+1;12.jpg;0.744;..\outputs\01_yolo\crops_raw\0001_12.png;..\outputs\01_yolo\annotated\0001_12_det.jpg;OK
+2;13.jpg;0.715;..\outputs\01_yolo\crops_raw\0002_13.png;..\outputs\01_yolo\annotated\0002_13_det.jpg;OK
+3;14.jpg;0.725;..\outputs\01_yolo\crops_raw\0003_14.png;..\outputs\01_yolo\annotated\0003_14_det.jpg;OK
+4;15.jpg;0.753;..\outputs\01_yolo\crops_raw\0004_15.png;..\outputs\01_yolo\annotated\0004_15_det.jpg;OK
+5;16.png;0.761;..\outputs\01_yolo\crops_raw\0005_16.png;..\outputs\01_yolo\annotated\0005_16_det.jpg;OK
+6;17.jpg;0.747;..\outputs\01_yolo\crops_raw\0006_17.png;..\outputs\01_yolo\annotated\0006_17_det.jpg;OK
+7;18.jpg;0.768;..\outputs\01_yolo\crops_raw\0007_18.png;..\outputs\01_yolo\annotated\0007_18_det.jpg;OK
+8;19.jpg;0.724;..\outputs\01_yolo\crops_raw\0008_19.png;..\outputs\01_yolo\annotated\0008_19_det.jpg;OK
+9;20.jpg;0.753;..\outputs\01_yolo\crops_raw\0009_20.png;..\outputs\01_yolo\annotated\0009_20_det.jpg;OK
+10;21.jpg;0.778;..\outputs\01_yolo\crops_raw\0010_21.png;..\outputs\01_yolo\annotated\0010_21_det.jpg;OK
+11;22.jpeg;0.728;..\outputs\01_yolo\crops_raw\0011_22.png;..\outputs\01_yolo\annotated\0011_22_det.jpg;OK
+12;23.jpeg;0.788;..\outputs\01_yolo\crops_raw\0012_23.png;..\outputs\01_yolo\annotated\0012_23_det.jpg;OK
+13;24.jpeg;0.708;..\outputs\01_yolo\crops_raw\0013_24.png;..\outputs\01_yolo\annotated\0013_24_det.jpg;OK
+14;5.jpeg;0.696;..\outputs\01_yolo\crops_raw\0014_5.png;..\outputs\01_yolo\annotated\0014_5_det.jpg;OK
+15;7.jpeg;0.529;..\outputs\01_yolo\crops_raw\0015_7.png;..\outputs\01_yolo\annotated\0015_7_det.jpg;OK
+16;8.jpg;0.730;..\outputs\01_yolo\crops_raw\0016_8.png;..\outputs\01_yolo\annotated\0016_8_det.jpg;OK

@@ -1,0 +1,17 @@
+filename;variant;pred_norm;gt;exact_match;char_similarity;runtime_ms;ocr_conf
+12.jpg;E0_base;B30222;B30222;True;1.0;1645;
+13.jpg;E0_base;RETC91H;RETC91H;True;1.0;720;
+14.jpg;E0_base;REK914H;REK914H;True;1.0;556;
+15.jpg;E0_base;AHR9;AHR9;True;1.0;508;
+16.png;E0_base;SN66XM7;SN66XMZ;False;0.857;684;
+17.jpg;E0_base;NF34465;NF34465;True;1.0;737;
+18.jpg;E0_base;CT22GXS;CT22GXS;True;1.0;957;
+19.jpg;E0_base;DOA56052;DOA56052;True;1.0;488;
+20.jpg;E0_base;LU332TW;LU332TW;True;1.0;1559;
+21.jpg;E2_bilateral;ENMJ72;EWIMJ72;False;0.714;702;
+22.jpeg;E0_base;24KZT5;24KZT5;True;1.0;821;
+23.jpeg;E0_base;42UK32;42UK32;True;1.0;1636;
+24.jpeg;E0_base;COECW560;COECW560;True;1.0;672;
+5.jpeg;E0_base;RERK2831;RERK2831;True;1.0;527;
+7.jpeg;E0_base;RE3G0227E;REGO227E;False;0.778;523;
+8.jpg;E0_base;PHI2EFR;PH12EFR;False;0.857;579;

@@ -1,0 +1,3 @@
+model;n_files;exact_match;plate_accuracy;char_similarity_mean;runtime_mean_ms
+Tesseract_bestof;16;14;0.8750;0.9772;2390.5
+EasyOCR_bestof;16;12;0.7500;0.9504;832.1

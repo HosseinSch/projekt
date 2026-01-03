@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large outputs (optional - auskommentieren falls du alles tracken willst)
+# outputs/01_yolo/annotated/*.jpg
+# outputs/01_yolo/crops_raw/*.png
+# outputs/02_preproc/S*/*.png
+# outputs/04_ocr_easyocr/used_images/*/*.png
+# outputs/05_eval/figures/*.png

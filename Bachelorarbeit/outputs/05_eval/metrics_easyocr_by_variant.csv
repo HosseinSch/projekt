@@ -1,0 +1,6 @@
+variant;n;pred_nonempty;regex_valid;regex_rate_pred;exact_match;plate_accuracy;char_similarity_mean;runtime_mean_ms
+E0_base;16;16;0;0.0000;12;0.7500;0.9414;833.2
+E1_clahe;16;16;0;0.0000;7;0.4375;0.8545;832.4
+E2_bilateral;16;16;0;0.0000;10;0.6250;0.9058;835.1
+E3_gamma07;16;16;0;0.0000;11;0.6875;0.9336;799.6
+E4_gamma14;16;16;0;0.0000;12;0.7500;0.9414;738.9

@@ -1,0 +1,6 @@
+variant;n;valid;exact;accuracy;similarity
+E0_base;16;16;12;0.750;0.941
+E1_clahe;16;16;7;0.438;0.855
+E2_bilateral;16;16;10;0.625;0.906
+E3_gamma07;16;16;11;0.688;0.934
+E4_gamma14;16;16;12;0.750;0.941
